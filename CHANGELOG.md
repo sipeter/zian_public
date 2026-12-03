@@ -2,6 +2,20 @@
 
 [简体中文](README.zh-CN.md) · [English](readme.md) · **[官网下载 / Download](https://ziansoft.com)**
 
+## 0.9.7.3 — 2026-12-03
+
+- 新增与 ZianIME.Windows 离线拼音输入法的本地专有词单向共享：自动读取拼音个人专有词用于语音精确纠错，未安装 ZianIME 时无任何影响。
+
+**安装与更新：** 已有用户可在软件内直接检查在线更新，升级保留设置与已安装模型；新用户请前往 [官网](https://ziansoft.com) 下载安装后通过在线更新升级至最新版本。手机端 ZianLink 保持 v0.9.5.0：Android 请从 [官网](https://ziansoft.com) 或 Google Play 获取，iOS IPA 可从 [v0.9.5.0 Release](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0) 下载（需签名后安装）。
+
+### English
+
+- Added one-way local custom-word sharing with ZianIME.Windows offline Pinyin IME: automatically reads personal proprietary words for exact voice recognition correction, with zero impact when ZianIME is not installed.
+
+**Installation and updates:** Existing users can update directly in-app via online update; settings and installed models are preserved. New users can install from the [official website](https://ziansoft.com) and update in-app to the latest version. ZianLink mobile apps remain on v0.9.5.0: Android is available via the [official website](https://ziansoft.com) or Google Play, and the iOS IPA is available in the [v0.9.5.0 Release](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0) (must be signed before installation).
+
+---
+
 ## 0.9.7.2 — 2026-12-03
 
 - 新增无输入框防误触保护：当焦点位于视频播放器（如 PotPlayer、VLC、mpv）、系统桌面或非输入区域时，不再自动发送 `Ctrl+V`，改为仅将识别文本复制到剪贴板并弹出轻提示，避免误触播放器快捷键或丢失口述内容（可在设置 → 文本处理中开关）。
