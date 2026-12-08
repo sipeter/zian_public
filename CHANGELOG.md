@@ -2,6 +2,24 @@
 
 [简体中文](README.zh-CN.md) · [English](readme.md) · **[官网下载 / Download](https://ziansoft.com)**
 
+## 0.9.8.0 — 2026-12-08
+
+- **识别性能与体积优化**：大幅提升 SenseVoice 与 FunASR Nano 识别与响应速度，显著降低显存与内存占用，GPU 完整安装包及 FunASR Nano GPU 组件体积明显缩减；优化长句句尾完整性与静音短按体验，引擎切换与退出更迅速。
+- **文件转写与多语言路径改进**：修复包含中文、日文、韩文等字符的文件路径与音频设备名识别显示问题，标准 16kHz 音频跳过多余转码，提升文件转写效率。
+- **麦克风自动恢复提示**：麦克风短暂离线并自动重连后，自动关闭离线警告并弹出恢复就绪提示，状态反馈更清晰。
+
+**安装与更新：** 新用户请前往 [官网](https://ziansoft.com) 下载 CPU 或 GPU 完整安装包；已有用户可在软件内直接检查在线更新，或下载对应离线升级程序（`upgrade.exe`）运行并选择原目录（保留设置与已安装模型）。已安装 FunASR Nano 的用户升级后在“管理模型”点击“在线安装”即可仅更新轻量运行时，原有模型权重自动复用。手机端 ZianLink 保持 v0.9.5.0：Android 请从 [官网](https://ziansoft.com) 或 Google Play 获取，iOS IPA 可从 [v0.9.5.0 Release](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0) 下载（需签名后安装）。
+
+### English
+
+- **Performance & Size Improvements**: Significantly faster recognition and lower VRAM/RAM usage for SenseVoice and FunASR Nano, with noticeably smaller GPU installer and FunASR Nano GPU component downloads; improved end-of-sentence completeness, short-press silence handling, and faster engine switching/exit.
+- **File Transcription & Unicode Compatibility**: Fixed recognition and display issues with CJK/Unicode file paths and audio device names, and skipped redundant transcoding for standard 16kHz audio.
+- **Microphone Recovery Feedback**: Automatically dismisses the offline warning and displays a ready notice once a disconnected microphone reconnects.
+
+**Installation and updates:** New users can download the CPU or GPU full installer from the [official website](https://ziansoft.com). Existing users can update directly in-app via online update or run the matching offline updater (`upgrade.exe`) against their existing folder (settings and installed models are preserved). Existing FunASR Nano users can click Online Install in Manage Models after upgrading to update only the lightweight runtime while reusing existing model weights. ZianLink mobile apps remain on v0.9.5.0: Android is available via the [official website](https://ziansoft.com) or Google Play, and the iOS IPA is available in the [v0.9.5.0 Release](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0) (must be signed before installation).
+
+---
+
 ## 0.9.7.3 — 2026-12-03
 
 - 新增与 ZianIME.Windows 离线拼音输入法的本地专有词单向共享：自动读取拼音个人专有词用于语音精确纠错，未安装 ZianIME 时无任何影响。

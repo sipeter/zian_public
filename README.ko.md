@@ -2,7 +2,7 @@
 
 # zian - 로컬 우선 오프라인 음성 입력 도구
 
-PC **v0.9.7.2**: [공식 웹사이트 다운로드](https://ziansoft.com) · [업데이트 내역](CHANGELOG.md). 모바일 ZianLink는 v0.9.5.0을 유지합니다([iOS IPA](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0)).
+PC **v0.9.8.0**: [공식 웹사이트 다운로드](https://ziansoft.com) · [업데이트 내역](CHANGELOG.md). 모바일 ZianLink는 v0.9.5.0을 유지합니다([iOS IPA](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0)).
 
 > 음성을 사용자의 기기에 그대로 보관합니다.
 >

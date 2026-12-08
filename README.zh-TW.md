@@ -2,7 +2,7 @@
 
 # zian - 本機優先的離線語音輸入工具
 
-PC **v0.9.7.2**：[官網下載完整安裝包](https://ziansoft.com) · [更新說明](CHANGELOG.md)。手機端 ZianLink 維持 v0.9.5.0（[iOS IPA](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0)）。
+PC **v0.9.8.0**：[官網下載完整安裝包](https://ziansoft.com) · [更新說明](CHANGELOG.md)。手機端 ZianLink 維持 v0.9.5.0（[iOS IPA](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0)）。
 
 > 讓語音留在自己的裝置上。
 >

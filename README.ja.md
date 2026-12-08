@@ -2,7 +2,7 @@
 
 # zian - ローカル優先のオフライン音声入力ツール
 
-PC **v0.9.7.2**：[公式サイトからダウンロード](https://ziansoft.com) · [更新履歴](CHANGELOG.md)。スマートフォン用 ZianLink は v0.9.5.0 のままです（[iOS IPA](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0)）。
+PC **v0.9.8.0**：[公式サイトからダウンロード](https://ziansoft.com) · [更新履歴](CHANGELOG.md)。スマートフォン用 ZianLink は v0.9.5.0 のままです（[iOS IPA](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0)）。
 
 > 音声を自分のデバイス内に保ちます。
 >

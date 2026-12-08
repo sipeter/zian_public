@@ -2,7 +2,7 @@
 
 # zian - Local-First Offline Voice Input
 
-PC **v0.9.7.2**: [Official Website Download](https://ziansoft.com) · [Release Notes](CHANGELOG.md). ZianLink mobile apps remain on v0.9.5.0 ([iOS IPA](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0)).
+PC **v0.9.8.0**: [Official Website Download](https://ziansoft.com) · [Release Notes](CHANGELOG.md). ZianLink mobile apps remain on v0.9.5.0 ([iOS IPA](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0)).
 
 > Keep your voice on your own device.
 >

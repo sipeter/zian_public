@@ -2,7 +2,7 @@
 
 # zian - 本地优先的离线语音输入工具
 
-PC **v0.9.7.2**：[官网下载完整安装包](https://ziansoft.com) · [更新说明](CHANGELOG.md)。手机端 ZianLink 保持 v0.9.5.0（[iOS IPA](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0)）。
+PC **v0.9.8.0**：[官网下载完整安装包](https://ziansoft.com) · [更新说明](CHANGELOG.md)。手机端 ZianLink 保持 v0.9.5.0（[iOS IPA](https://github.com/sipeter/zian_public/releases/tag/v0.9.5.0)）。
 
 > 让语音留在自己的设备上。
 >
